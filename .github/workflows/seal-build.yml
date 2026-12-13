@@ -35,6 +35,12 @@ jobs:
           # ruby-builder has no TruffleRuby 24.x build for ubuntu-latest (26.04).
           - os: ubuntu-24.04
             ruby: truffleruby-24.0
+          - os: ubuntu-24.04
+            ruby: truffleruby-24.1
+          - os: ubuntu-24.04
+            ruby: truffleruby-24.2
+          - os: ubuntu-24.04
+            ruby: truffleruby-25.0
     runs-on: ${{matrix.os}}
 
     steps:
